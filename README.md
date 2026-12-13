@@ -9,7 +9,8 @@ static HTTP server.
 
 ## Deploy to Vercel
 
-1. Import this repository in Vercel and select the `main` branch.
+1. Import this repository in Vercel and select the `docs/vercel-deployment`
+   branch (or `main` after merging this guide).
 2. Set the **Framework Preset** to **Other**.
 3. Use the repository root (`.`) as the **Root Directory**.
 4. Leave **Build Command** and **Install Command** empty. Set **Output
